@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+}
+
+.top-section {
+    background-color: #1F2937;
+    padding: 0 64px;
+}
+
+.header-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.website-intro {
+    display: flex;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    gap: 12px;
+}
+
+a {
+    text-decoration: none;
+    color: beige;
+}
+
+.logo-text {
+    font-size: 24px;
+    color: #F9FAF8;
+}
