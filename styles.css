@@ -85,7 +85,8 @@ body {
     background-color: #3882F6;
     padding: 64px;
     /* background-clip: content-box; */
-    justify-content: space-around;
+    justify-content: space-between;
+    align-items: center;
     gap: 32px;
 }
 
@@ -130,7 +131,7 @@ a {
     background-color: #3882F6;
     padding: 8px 24px;
     border-radius: 10px;
-    color: white; /* fix button size */
+    color: white; 
 }
 
 .button-with-border {
