@@ -2,6 +2,8 @@ body {
     margin: 0;
 }
 
+/* TOP SECTION */
+
 .top-section {
     background-color: #1F2937;
     padding: 0 128px;
@@ -13,7 +15,6 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    /* margin-bottom: 128px; better way to do this? */
 }
 
 .website-intro {
@@ -30,6 +31,20 @@ body {
     gap: 12px;
     flex: 400px;
 }
+
+.logo-text, .call-to-action-text {
+    font-size: 24px;
+    color: #F9FAF8;
+    font-weight: bold;
+}
+
+.top-main-image {
+    width: 500px;
+    height: 350px;
+    display: flex;
+}
+
+/* OTHER SECTIONS */
 
 .random-info-section {
     display: flex;
@@ -123,17 +138,8 @@ p {
     margin: 0px;
 }
 
-.logo-text, .call-to-action-text {
-    font-size: 24px;
-    color: #F9FAF8;
-    font-weight: bold;
-}
-
-.top-main-image {
-    width: 500px; /* should i be setting it like this? */
-    height: 350px;
-    display: flex;
-    /* flex: 1 0 auto; */
+h1 {
+    margin: 0px;
 }
 
 .hero-section-text {
