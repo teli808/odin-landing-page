@@ -13,20 +13,23 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 64px; /* better way to do this? */
+    /* margin-bottom: 128px; better way to do this? */
 }
 
 .website-intro {
     display: flex;
-    margin-bottom: 64px;
-    justify-content: space-between;
+    /* margin-bottom: 64px; */
+    justify-content: center;
     gap: 32px;
+    padding: 96px;
+    align-items: center;
 }
 
 .left-website-intro {
     display: flex;
     flex-direction: column;
     gap: 6px;
+    flex: 0 1 400px;
 }
 
 .random-info-section {
@@ -47,6 +50,7 @@ body {
 .images-container {
     display: flex;
     gap: 32px;
+    flex-wrap: wrap;
 }
 
 .individual-image {
@@ -123,8 +127,8 @@ a {
 }
 
 .top-main-image {
-    width: 600px; /* should i be setting it like this? */
-    height: 200px;
+    width: 500px; /* should i be setting it like this? */
+    height: 350px;
     display: flex;
     /* flex: 1 0 auto; */
 }
