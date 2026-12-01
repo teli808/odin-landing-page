@@ -23,6 +23,12 @@ body {
     gap: 32px;
 }
 
+.left-website-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
 .random-info-section {
     display: flex;
     flex-direction: column;
@@ -54,7 +60,8 @@ body {
 .individual-image img {
     width: 150px;
     height: 150px;
-    border: 5px solid #3882F6;
+    border: 4px solid #3882F6;
+    border-radius: 10px;
 }
 
 .testimonial-section {
@@ -84,10 +91,17 @@ body {
     margin: 64px 96px;
     background-color: #3882F6;
     padding: 64px;
-    /* background-clip: content-box; */
     justify-content: space-between;
     align-items: center;
     gap: 32px;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    background-color: #1F2937;
+    padding: 32px 64px;
+    color: white;
 }
 
 ul {
@@ -131,7 +145,8 @@ a {
     background-color: #3882F6;
     padding: 8px 24px;
     border-radius: 10px;
-    color: white; 
+    color: white;
+    width: 100px; 
 }
 
 .button-with-border {
